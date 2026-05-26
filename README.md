@@ -1,7 +1,3 @@
-Here’s a polished **README draft** for your *Super Store Sales Dashboard* project. It’s structured to be clear, professional, and easy for others to understand and use:
-
----
-
 # 📊 Super Store Sales Dashboard
 
 ## 📌 Overview
